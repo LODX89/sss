@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Krunker-like 3D Shooter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="ui">
+    <div id="hud">
+      <div>نقاط: <span id="scoreVal">0</span></div>
+      <div>صحة: <span id="hpVal">100</span></div>
+      <div>سلاح: <span id="weaponVal">Pistol</span></div>
+      <div>ذخيرة: <span id="ammoVal">∞</span></div>
+    </div>
+    <div id="controls">
+      <button id="btnPistol">Pistol</button>
+      <button id="btnSMG">SMG</button>
+      <button id="btnShotgun">Shotgun</button>
+      <button id="btnSpawnEnemy">Spawn Enemy</button>
+    </div>
+    <div id="webrtc">
+      <div>Online (بدون سيرفر Node):</div>
+      <button id="createOffer">إنشاء Offer</button>
+      <button id="createAnswer">إنشاء Answer من Offer</button>
+      <textarea id="sdpBox" placeholder="سيديات/لصق هنا" ></textarea>
+      <button id="applySdp">تطبيق SDP</button>
+    </div>
+    <div id="instructions">WASD للحركة — الماوس للتصويب — زر الفأرة الأيسر لإطلاق — R لإعادة تشغيل</div>
+  </div>
+
+  <canvas id="gameCanvas"></canvas>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
